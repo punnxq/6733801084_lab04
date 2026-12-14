@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Mapping Application</title>
+    <link rel="stylesheet" href="mydiv.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- ส่วนหัว (Header) -->
+    <div class="header">
+        <h1>My Web Mapping Application</h1>
+        <p>Introduction to DIV Layout</p>
+    </div>
+
+    <!-- ส่วนเนื้อหาตรงกลาง แบ่ง 2 คอลัมน์ -->
+    <div class="main-content">
+        <!-- แถบเมนูซ้าย (Layers) -->
+        <div class="sidebar">
+            <h3>Layers</h3>
+            <div class="layer-item">
+                <input type="checkbox" id="provinces" name="layer" value="provinces">
+                <label for="provinces">Provinces</label>
+            </div>
+            <div class="layer-item">
+                <input type="checkbox" id="roads" name="layer" value="roads">
+                <label for="roads">Roads</label>
+            </div>
+            <div class="layer-item">
+                <input type="checkbox" id="rivers" name="layer" value="rivers">
+                <label for="rivers">Rivers</label>
+            </div>
+        </div>
+
+        <!-- พื้นที่แผนที่ขวา (Map) -->
+        <div class="map-section">
+            <h3>Map</h3>
+            <div class="map-box">
+                Map will appear here
+            </div>
+            <p class="map-desc">This area can contain the interactive web map.</p>
+        </div>
+    </div>
+
+    <!-- ส่วนท้าย (Footer) -->
+    <div class="footer">
+        Web Mapping Application Course
+    </div>
+</div>
+
+</body>
+</html>

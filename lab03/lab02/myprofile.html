@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Preeyaporn</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="myprofile.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> เกี่ยวกับฉัน</a>
+        <a href="#hobbies" class="nav-link"><i class="fa-solid fa-heart"></i> ความชอบ</a>
+        <a href="#members" class="nav-link"><i class="fa-solid fa-users"></i> ข้อมูลนักศึกษา</a>
+        <a href="#works" class="nav-link"><i class="fa-solid fa-folder"></i> ผลงาน</a>
+        <a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> ติดต่อ</a>
+    </div>
+</nav>
+
+<div class="resume-paper">
+
+    <header class="profile-header">
+        <div class="header-left">
+            <a href="conan.jpg" target="_blank">
+                <img src="conan.jpg" alt="Profile Picture" width="190" height="230" id="profile-pic">
+            </a>
+        </div>
+
+        <div class="header-right">
+            <h1 id="main-title">Preeyaporn Kampol <span class="star-top">&#9733;</span></h1>
+            <p class="subtitle">&#9734; Geoinformatics, College of Computing, KKU</p>
+
+            <div class="top-contact">
+                <span><i class="fa-brands fa-instagram"></i> punnxq</span>
+                <span><i class="fa-solid fa-envelope"></i> Preeyaporn.ka@kkumail.com</span>
+            </div>
+
+            <hr>
+
+            <div class="bio-details">
+                <p><strong>ชื่อ - สกุล :</strong> นางสาวปรียาภรณ์ คำพล</p>
+                <p><strong>ชื่อเล่น :</strong> นาเดียร์</p>
+                <p><strong>รหัสนักศึกษา :</strong> 673380108-4</p>
+                <p><strong>MBTI :</strong> INTJ</p>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="resume-section">
+        <div class="section-heading">
+            <h2><span class="star-icon">&#10022;</span> ABOUT ME (ประวัติส่วนตัว)</h2>
+            <span class="heading-line"></span>
+        </div>
+        <p id="about-text">
+            สวัสดีค่ะ ดิฉันชื่อ นางสาวปรียาภรณ์ คำพล ชื่อเล่นชื่อ นาเดียร์ รหัสนักศึกษา 673380108-4 
+            กำลังศึกษาอยู่ที่สาขาวิชาภูมิสารสนเทศศาสตร์ วิทยาลัยการคอมพิวเตอร์ มหาวิทยาลัยขอนแก่น 
+            โดยปกติแล้วเป็นคนค่อนข้างเงียบๆ มีไทป์ MBTI คือ INTJ เป็นคนรักอิสระ อยากทำอะไรก็ทำ 
+            ชอบใช้เวลาอยู่เงียบๆ คนเดียว และมีโลกส่วนตัวค่อนข้างสูง แต่มีแฟนนะอิอิ
+        </p>
+
+        <h3>My Motto (คติประจำใจ)</h3>
+        <p class="motto-box">
+            "Just do my best, nothing to regret."
+        </p>
+    </section>
+
+    <section id="hobbies" class="resume-section">
+        <div class="two-col-section">
+            <div class="col-box">
+                <h2><span class="star-icon">&#10022;</span> MY HOBBIES (งานอดิเรก)</h2>
+                <ul>
+                    <li class="list-item">Watching series</li>
+                    <li class="list-item">Reading novels</li>
+                </ul>
+            </div>
+
+            <div class="col-box">
+                <h2><span class="star-icon">&#10022;</span> FAVORITE BANDS (วงดนตรีที่ชอบ)</h2>
+                <ol>
+                    <li class="list-item">aespa</li>
+                    <li class="list-item">BTS</li>
+                    <li class="list-item">NCT</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <section id="members" class="resume-section">
+        <div class="section-heading">
+            <h2><span class="star-icon">&#10022;</span> STUDENT INFORMATION</h2>
+            <span class="heading-line"></span>
+        </div>
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Major</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Preeyaporn Kampol</td>
+                <td>Geoinformatics College of Computing, KKU</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Kritsakorn Saensakul</td>
+                <td>Cybersecurity College of Computing, KKU</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="works" class="resume-section">
+        <div class="section-heading">
+            <h2><span class="star-icon">&#10022;</span> ผลงานและแบบฝึกหัด</h2>
+            <span class="heading-line"></span>
+        </div>
+        <div class="work-grid">
+            <div class="work-card">
+                <div class="work-icon"><i class="fa-solid fa-file-lines"></i></div>
+                <h3>แบบฟอร์ม</h3>
+                <p>Form ข้อมูลนักศึกษา</p>
+                <a href="myform.html" target="_blank" class="btn-open">เปิดดู</a>
+            </div>
+
+            <div class="work-card">
+                <div class="work-icon"><i class="fa-solid fa-table-columns"></i></div>
+                <h3>Layout ด้วย div</h3>
+                <p>Template สำหรับ Web Map</p>
+                <a href="mydiv.html" target="_blank" class="btn-open">เปิดดู</a>
+            </div>
+
+            <div class="work-card">
+                <div class="work-icon"><i class="fa-solid fa-calculator"></i></div>
+                <h3>เครื่องคิดเลข</h3>
+                <p>HTML + CSS + JavaScript</p>
+                <a href="calculator.html" target="_blank" class="btn-open">เปิดดู</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="resume-section">
+        <div class="section-heading">
+            <h2><span class="star-icon">&#10022;</span> CONTACT (ช่องทางติดต่อ)</h2>
+            <span class="heading-line"></span>
+        </div>
+        <p class="contact-list">
+            <i class="fa-brands fa-instagram"></i> My Instagram: <a href="https://www.instagram.com/punnxq" target="_blank" class="contact-link">punnxq</a>
+            <br>
+            <i class="fa-brands fa-facebook"></i> My Facebook: <a href="https://www.facebook.com" target="_blank" class="contact-link">ปรียาภรณ์ คำพล</a>
+            <br>
+            <i class="fa-solid fa-envelope"></i> Email: <a href="mailto:Preeyaporn.ka@kkumail.com" class="contact-link">Preeyaporn.ka@kkumail.com</a>
+        </p>
+
+        <div class="map-container">
+            <h3>Location: College of Computing, KKU</h3>
+            <iframe src="https://maps.google.com/maps?q=College%20of%20Computing%20Khon%20Kaen%20University&t=&z=16&ie=UTF8&iwloc=&output=embed" width="500" height="320"></iframe>
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>

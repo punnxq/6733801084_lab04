@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Information Form</title>
+    <link rel="stylesheet" href="myform.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h1 id="form-title">Personal Information Form</h1>
+    <p class="form-subtitle">Please fill out your information completely</p>
+
+    <form action="#" method="post">
+        <h3 class="section-heading">General Information & Account</h3>
+
+        <label for="fullname">Full Name :</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+        <label for="nickname">Nickname :</label>
+        <input type="text" id="nickname" name="nickname" placeholder="Enter your nickname">
+
+        <label for="std_id">Student ID :</label>
+        <input type="text" id="std_id" name="std_id" placeholder="e.g. 673380108-4">
+
+        <label for="password">Password :</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+        <hr>
+
+        <h3 class="section-heading">Education & Interests</h3>
+
+        <label>Gender :</label>
+        <div class="radio-group">
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male" class="inline-label">Male</label>
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female" class="inline-label">Female</label>
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other" class="inline-label">Prefer not to say</label>
+        </div>
+
+        <label for="major">Major :</label>
+        <select id="major" name="major">
+            <option value="">-- Select your major --</option>
+            <option value="GIS">Geoinformatics</option>
+            <option value="CS">Computer Science</option>
+            <option value="IT">Information Technology</option>
+            <option value="CYBER">Cybersecurity</option>
+            <option value="AI">Artificial Intelligence</option>
+        </select>
+
+        <fieldset>
+            <legend>Hobbies (Select one or more)</legend>
+            <input type="checkbox" id="hobby1" name="hobby" value="Watching series">
+            <label for="hobby1" class="inline-label">Watching series</label>
+            <input type="checkbox" id="hobby2" name="hobby" value="Reading novels">
+            <label for="hobby2" class="inline-label">Reading novels</label>
+            <input type="checkbox" id="hobby3" name="hobby" value="Listening to music">
+            <label for="hobby3" class="inline-label">Listening to music</label>
+            <input type="checkbox" id="hobby4" name="hobby" value="Playing games">
+            <label for="hobby4" class="inline-label">Playing games</label>
+        </fieldset>
+
+        <label for="address">Current Address / About Yourself :</label>
+        <textarea id="address" name="address" rows="4" cols="45" placeholder="Enter additional details..."></textarea>
+
+        <div class="button-group">
+            <input type="submit" value="Submit" class="btn-submit">
+            <input type="reset" value="Reset" class="btn-reset">
+            <button type="button" class="btn-check" onclick="alert('Information verified successfully!')">Check</button>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+	<head>
+        <meta charset="utf-8">
+		<title>Lab03-1 </title>
+	</head>
+	<body>
+		<div id="col1">
+			<p> DOM Example</p>
+		</div>
+		<div id="col2">
+			<ul id="colorlist">
+				<li>Red</li>
+				<li>Green</li>
+			</ul>
+			<ol id="animallist">
+				<li>Dog</li>
+				<li>Cat</li>
+			</ol>
+		</div>
+        
+        <button onclick="changeDOM()">Click Me!</button>
+
+        <script>
+            function changeDOM() {
+                var col1P = document.getElementById("col1").getElementsByTagName("p")[0];
+                col1P.innerHTML = "ปรียาภรณ์ คำพล 673380108-4 - Lab03 DOM Example";
+
+                var colorItems = document.getElementById("colorlist").getElementsByTagName("li");
+                colorItems[0].style.color = "red";
+                colorItems[1].style.color = "green";
+
+                var animalList = document.getElementById("animallist");
+                var animalItems = animalList.getElementsByTagName("li");
+                animalItems[0].innerHTML = '<img src="dog.jpg" alt="Dog" width="150">';
+                animalItems[1].innerHTML = '<img src="cat.jpg" alt="Cat" width="150">';
+
+                if (animalItems.length < 3) {
+                    var ratLi = document.createElement("li");
+                    ratLi.innerHTML = '<img src="rat.jpg" alt="Rat" width="150">';
+                    animalList.appendChild(ratLi);
+                }
+            }
+        </script>
+	</body>
+</html>

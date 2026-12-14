@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Preeyaporn</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="lab02/myprofile.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> เกี่ยวกับฉัน</a>
+        <a href="#hobbies" class="nav-link"><i class="fa-solid fa-heart"></i> ความชอบ</a>
+        <a href="#members" class="nav-link"><i class="fa-solid fa-users"></i> ข้อมูลนักศึกษา</a>
+        <a href="#works" class="nav-link"><i class="fa-solid fa-folder"></i> ผลงาน</a>
+        <a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> ติดต่อ</a>
+    </div>
+</nav>
+
+<div class="resume-paper" id="resume-box">
+
+    <div style="display: flex; justify-content: flex-end; gap: 8px; margin-bottom: 15px; flex-wrap: wrap;">
+        <button type="button" onclick="greetVisitor()" style="padding: 6px 12px; border-radius: 6px; border: 1px solid #ccc; cursor: pointer; font-family: 'Prompt', sans-serif;">
+            <i class="fa-solid fa-hand-sparkles"></i> ทักทายผู้เข้าชม
+        </button>
+        <button type="button" onclick="toggleTheme()" id="theme-btn" style="padding: 6px 12px; border-radius: 6px; border: 1px solid #ccc; cursor: pointer; font-family: 'Prompt', sans-serif;">
+            <i class="fa-solid fa-moon"></i> โหมดมืด
+        </button>
+    </div>
+
+    <p id="visitor-greeting" style="font-weight: 500; color: #d63384; margin-bottom: 10px;"></p>
+
+    <header class="profile-header">
+        <div class="header-left">
+            <a href="lab02/conan.jpg" target="_blank">
+                <img src="lab02/conan.jpg" alt="Profile Picture" width="190" height="230" id="profile-pic">
+            </a>
+        </div>
+
+        <div class="header-right">
+            <h1 id="main-title">Preeyaporn Kampol <span class="star-top">&#9733;</span></h1>
+            <p class="subtitle">&#9734; Geoinformatics, College of Computing, KKU</p>
+
+            <div class="top-contact">
+                <span><i class="fa-brands fa-instagram"></i> punnxq</span>
+                <span><i class="fa-solid fa-envelope"></i> Preeyaporn.ka@kkumail.com</span>
+            </div>
+
+            <hr>
+
+            <div class="bio-details">
+                <p><strong>ชื่อ - สกุล :</strong> นางสาวปรียาภรณ์ คำพล</p>
+                <p><strong>ชื่อเล่น :</strong> นาเดียร์</p>
+                <p><strong>รหัสนักศึกษา :</strong> 673380108-4</p>
+                <p><strong>MBTI :</strong> INTJ</p>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="resume-section">
+        <div class="section-heading">
+            <h2><span class="star-icon">&#10022;</span> ABOUT ME (ประวัติส่วนตัว)</h2>
+            <span class="heading-line"></span>
+        </div>
+        <p id="about-text">
+            สวัสดีค่ะ ดิฉันชื่อ นางสาวปรียาภรณ์ คำพล ชื่อเล่นชื่อ นาเดียร์ รหัสนักศึกษา 673380108-4 
+            กำลังศึกษาอยู่ที่สาขาวิชาภูมิสารสนเทศศาสตร์ วิทยาลัยการคอมพิวเตอร์ มหาวิทยาลัยขอนแก่น 
+            โดยปกติแล้วเป็นคนค่อนข้างเงียบๆ มีไทป์ MBTI คือ INTJ เป็นคนรักอิสระ อยากทำอะไรก็ทำ 
+            ชอบใช้เวลาอยู่เงียบๆ คนเดียว และมีโลกส่วนตัวค่อนข้างสูง แต่มีแฟนนะอิอิ
+        </p>
+
+        <div style="display: flex; align-items: center; gap: 10px; margin-top: 10px;">
+            <h3 style="margin: 0;">My Motto (คติประจำใจ)</h3>
+            <button type="button" onclick="changeMotto()" style="padding: 3px 10px; border-radius: 5px; border: 1px solid #ccc; cursor: pointer; font-size: 12px; font-family: 'Prompt', sans-serif;">
+                สลับภาษา EN/TH
+            </button>
+        </div>
+        <p class="motto-box" id="motto-text">
+            "Just do my best, nothing to regret."
+        </p>
+    </section>
+
+    <section id="hobbies" class="resume-section">
+        <div class="two-col-section">
+            <div class="col-box">
+                <h2><span class="star-icon">&#10022;</span> MY HOBBIES (งานอดิเรก)</h2>
+                <ul>
+                    <li class="list-item">Watching series</li>
+                    <li class="list-item">Reading novels</li>
+                </ul>
+            </div>
+
+            <div class="col-box">
+                <h2><span class="star-icon">&#10022;</span> FAVORITE BANDS (วงดนตรีที่ชอบ)</h2>
+                <ol>
+                    <li class="list-item">aespa</li>
+                    <li class="list-item">BTS</li>
+                    <li class="list-item">NCT</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <section id="members" class="resume-section">
+        <div class="section-heading">
+            <h2><span class="star-icon">&#10022;</span> STUDENT INFORMATION</h2>
+            <span class="heading-line"></span>
+        </div>
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Major</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Preeyaporn Kampol</td>
+                <td>Geoinformatics College of Computing, KKU</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Kritsakorn Saensakul</td>
+                <td>Cybersecurity College of Computing, KKU</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="works" class="resume-section">
+        <div class="section-heading">
+            <h2><span class="star-icon">&#10022;</span> ผลงานและแบบฝึกหัด</h2>
+            <span class="heading-line"></span>
+        </div>
+        <div class="work-grid">
+            <div class="work-card">
+                <div class="work-icon"><i class="fa-solid fa-file-lines"></i></div>
+                <h3>แบบฟอร์ม</h3>
+                <p>Form ข้อมูลนักศึกษา</p>
+                <a href="lab02/myform.html" target="_blank" class="btn-open">เปิดดู</a>
+            </div>
+
+            <div class="work-card">
+                <div class="work-icon"><i class="fa-solid fa-table-columns"></i></div>
+                <h3>Layout ด้วย div</h3>
+                <p>Template สำหรับ Web Map</p>
+                <a href="lab02/mydiv.html" target="_blank" class="btn-open">เปิดดู</a>
+            </div>
+
+            <div class="work-card">
+                <div class="work-icon"><i class="fa-solid fa-calculator"></i></div>
+                <h3>เครื่องคิดเลข</h3>
+                <p>HTML + CSS + JavaScript</p>
+                <a href="lab02/calculator.html" target="_blank" class="btn-open">เปิดดู</a>
+            </div>
+
+            <div class="work-card">
+                <div class="work-icon"><i class="fa-solid fa-code"></i></div>
+                <h3>DOM Manipulation</h3>
+                <p>Lab03-1 จัดการ HTML DOM</p>
+                <a href="lab03-1.html" target="_blank" class="btn-open">เปิดดู</a>
+            </div>
+
+            <div class="work-card">
+                <div class="work-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                <h3>JS Events & Form</h3>
+                <p>Lab03-2 ฟังก์ชันและการคำนวณ</p>
+                <a href="lab03-2.html" target="_blank" class="btn-open">เปิดดู</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="resume-section">
+        <div class="section-heading">
+            <h2><span class="star-icon">&#10022;</span> CONTACT (ช่องทางติดต่อ)</h2>
+            <span class="heading-line"></span>
+        </div>
+        <p class="contact-list">
+            <i class="fa-brands fa-instagram"></i> My Instagram: <a href="https://www.instagram.com/punnxq" target="_blank" class="contact-link">punnxq</a>
+            <br>
+            <i class="fa-brands fa-facebook"></i> My Facebook: <a href="https://www.facebook.com" target="_blank" class="contact-link">ปรียาภรณ์ คำพล</a>
+            <br>
+            <i class="fa-solid fa-envelope"></i> Email: <a href="mailto:Preeyaporn.ka@kkumail.com" class="contact-link">Preeyaporn.ka@kkumail.com</a>
+        </p>
+
+        <div class="map-container">
+            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+                <h3 style="margin: 0;">Location: College of Computing, KKU</h3>
+                <button type="button" onclick="toggleMap()" id="map-btn" style="padding: 4px 10px; border-radius: 5px; border: 1px solid #ccc; cursor: pointer; font-size: 12px; font-family: 'Prompt', sans-serif;">
+                    ซ่อนแผนที่
+                </button>
+            </div>
+            <iframe id="kku-map" src="https://maps.google.com/maps?q=College%20of%20Computing%20Khon%20Kaen%20University&t=&z=16&ie=UTF8&iwloc=&output=embed" width="500" height="320"></iframe>
+        </div>
+    </section>
+
+</div>
+
+<script>
+    var isDark = false;
+    var isThaiMotto = false;
+
+    function greetVisitor() {
+        var visitorName = prompt("กรุณากรอกชื่อของคุณ:");
+        var greetingEl = document.getElementById("visitor-greeting");
+        if (visitorName !== null && visitorName.trim() !== "") {
+            greetingEl.innerHTML = "ยินดีต้อนรับคุณ " + visitorName + " เข้าสู่โปรไฟล์ของนาเดียร์ค่ะ!";
+        }
+    }
+
+    function toggleTheme() {
+        var paper = document.getElementById("resume-box");
+        var btn = document.getElementById("theme-btn");
+        var title = document.getElementById("main-title");
+        var aboutText = document.getElementById("about-text");
+        var mottoText = document.getElementById("motto-text");
+        var h2List = document.getElementsByTagName("h2");
+        var h3List = document.getElementsByTagName("h3");
+        var colBoxes = document.getElementsByClassName("col-box");
+        var workCards = document.getElementsByClassName("work-card");
+        var tdList = document.getElementsByTagName("td");
+        var contactLinks = document.getElementsByClassName("contact-link");
+        var greetingEl = document.getElementById("visitor-greeting");
+
+        if (!isDark) {
+            document.body.style.background = "#12121f";
+            paper.style.backgroundColor = "#1e1e2f";
+            paper.style.color = "#f1f5f9";
+            title.style.color = "#60a5fa";
+            greetingEl.style.color = "#f472b6";
+
+            aboutText.style.backgroundColor = "#2a2a40";
+            aboutText.style.color = "#f1f5f9";
+
+            mottoText.style.backgroundColor = "#2a2a40";
+            mottoText.style.color = "#e2e8f0";
+
+            for (var i = 0; i < h2List.length; i++) {
+                h2List[i].style.color = "#60a5fa";
+            }
+            for (var i = 0; i < h3List.length; i++) {
+                h3List[i].style.color = "#93c5fd";
+            }
+            for (var i = 0; i < colBoxes.length; i++) {
+                colBoxes[i].style.backgroundColor = "#2a2a40";
+                colBoxes[i].style.color = "#f1f5f9";
+            }
+            for (var i = 0; i < workCards.length; i++) {
+                workCards[i].style.backgroundColor = "#2a2a40";
+                workCards[i].style.color = "#f1f5f9";
+            }
+            for (var i = 0; i < tdList.length; i++) {
+                tdList[i].style.backgroundColor = "#2a2a40";
+                tdList[i].style.color = "#f1f5f9";
+            }
+            for (var i = 0; i < contactLinks.length; i++) {
+                contactLinks[i].style.color = "#93c5fd";
+            }
+
+            btn.innerHTML = '<i class="fa-solid fa-sun"></i> โหมดสว่าง';
+            isDark = true;
+        } else {
+            document.body.style.background = "";
+            paper.style.backgroundColor = "";
+            paper.style.color = "";
+            title.style.color = "";
+            greetingEl.style.color = "#d63384";
+
+            aboutText.style.backgroundColor = "";
+            aboutText.style.color = "";
+
+            mottoText.style.backgroundColor = "";
+            mottoText.style.color = "";
+
+            for (var i = 0; i < h2List.length; i++) {
+                h2List[i].style.color = "";
+            }
+            for (var i = 0; i < h3List.length; i++) {
+                h3List[i].style.color = "";
+            }
+            for (var i = 0; i < colBoxes.length; i++) {
+                colBoxes[i].style.backgroundColor = "";
+                colBoxes[i].style.color = "";
+            }
+            for (var i = 0; i < workCards.length; i++) {
+                workCards[i].style.backgroundColor = "";
+                workCards[i].style.color = "";
+            }
+            for (var i = 0; i < tdList.length; i++) {
+                tdList[i].style.backgroundColor = "";
+                tdList[i].style.color = "";
+            }
+            for (var i = 0; i < contactLinks.length; i++) {
+                contactLinks[i].style.color = "";
+            }
+
+            btn.innerHTML = '<i class="fa-solid fa-moon"></i> โหมดมืด';
+            isDark = false;
+        }
+    }
+
+    function changeMotto() {
+        var mottoEl = document.getElementById("motto-text");
+        if (!isThaiMotto) {
+            mottoEl.innerHTML = '"ทำวันนี้ให้ดีที่สุด จะได้ไม่ต้องเสียใจทีหลัง"';
+            isThaiMotto = true;
+        } else {
+            mottoEl.innerHTML = '"Just do my best, nothing to regret."';
+            isThaiMotto = false;
+        }
+    }
+
+    function toggleMap() {
+        var mapEl = document.getElementById("kku-map");
+        var mapBtn = document.getElementById("map-btn");
+        if (mapEl.style.display === "none") {
+            mapEl.style.display = "block";
+            mapBtn.innerHTML = "ซ่อนแผนที่";
+        } else {
+            mapEl.style.display = "none";
+            mapBtn.innerHTML = "แสดงแผนที่";
+        }
+    }
+</script>
+
+</body>
+</html>
